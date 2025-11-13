@@ -1,0 +1,23 @@
+# Binaries
+bin/
+*.exe
+*.test
+*.out
+
+# Build artifacts
+coverage.out
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+.env.local
+
+# Dependency directories
+vendor/
+
+# Docker
+**/docker-data/
